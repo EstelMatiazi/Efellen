@@ -4612,6 +4612,8 @@ namespace Server
 							item.ItemID == 0x1B76 || 
 							item.ItemID == 0x6619 || 
 							item.ItemID == 0x6609 || 
+							item.ItemID == 0x65ED || 
+							item.ItemID == 0x65EE || 
 							item.ItemID == 0x1B77 || 
 							item.ItemID == 0x1B78 || 
 							item.ItemID == 0x1B79 || 
