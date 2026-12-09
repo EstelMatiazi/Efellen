@@ -12,7 +12,7 @@ namespace Server.Custom.Ascensions
             if (weapon == null)
                 return false;
 
-            return weapon.Type is BaseSword;
+            return weapon.Type == WeaponType.Slashing;
         }
 
         public static void ApplyCullingStrikeProc(PlayerMobile pm, Mobile target, int level)
